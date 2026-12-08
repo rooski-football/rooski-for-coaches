@@ -23,7 +23,7 @@ How a staff reads an opponent: who they are, film by film, then the tables in th
 
 | Section | What it answers | Watch |
 |---|---|---|
-| `at_a_glance` | Run/pass, success, yards/play, explosives, negatives, turnovers, 3rd-down conversions, red zone | Turnovers and TDs are counts. Every rate has its n |
+| `at_a_glance` | Run/pass, success, yards/play, explosives, negatives, turnovers, 3rd-down conversions, red zone | Turnovers and TDs are counts. Every rate has its count, said as "X of Y" |
 | `games` | Each film: date, opponent, snaps, run %, success, explosive, waves | A game marked "base only" has no coverage or route detail |
 | `quarterbacks` (full) | Who played QB, by jersey | A second QB with real snaps is a split worth its own run |
 | `down_distance` | Run/pass and results by down and band | The bands come from the definitions printed in the report |

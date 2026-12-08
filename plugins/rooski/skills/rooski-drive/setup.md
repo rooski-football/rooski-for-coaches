@@ -77,6 +77,16 @@ Use the build rule in SKILL.md, item by item, in the plan's order.
    - A line with no `id`: nothing of that season was built, so there is nothing to move. Skip it.
 4. **Sum up in one line:** "Built `<counts.total>` folders and files for your `<live_year>` season."
 5. **Move the older map versions** (SKILL.md, Writing the Home Map, step 3).
+6. **Show him what he can do next.** Setup is never the end of the chat, and no one item is the next step he must take. Say:
+   > Your Rooski Drive is ready. Here's what you can do now:
+   > - "Start my day" for your brief and your list, every day
+   > - "Start my Reset" to close out this season and plan the next
+   > - "Build my coaching resume" or "Help me with this job"
+   > - "Scout [opponent]" or "Self-scout our 3rd downs"
+   >
+   > Or just tell me what you're working on.
+
+   Keep "Start my day" first. Leave out a line whose tool he doesn't have (no scouting data on his seat: drop the scout line). Then follow his pick; if he names none, stop there.
 
 ## Program drive (only when Rooski can't build it)
 

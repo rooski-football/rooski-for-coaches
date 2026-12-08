@@ -30,7 +30,7 @@ Use one filter set plus one `group_by`. Example: their 3rd & long (7–10) by fo
   - The season line means the newest season only.
   - A charting line means a season or games that did not chart the field.
   - Say each one that applies.
-- **n is the real count.** Never count the play list yourself. `group_by` gives every value with its n and tier.
+- **The tool's count is the real one.** Never count the play list yourself. `group_by` gives every value with its count (the tool calls it `n`; the coach never sees that letter) and tier.
 - **A zero needs a reason.** It may mean the games are not loaded or the field is not charted, so check before saying "never".
 - **Several seasons:** `group_by: "season"` gives each season as a rate. Compare rates across seasons, not counts, because the number of teams charted changed.
 
@@ -43,5 +43,5 @@ Use one filter set plus one `group_by`. Example: their 3rd & long (7–10) by fo
 
 ## Not a tendency question
 
-- **A single-call prediction** ("what will they call?"): give the tendency with n and say plainly that no call is certain.
+- **A single-call prediction** ("what will they call?"): give the tendency with its count and say plainly that no call is certain.
 - **"Teams that look like this opponent":** this is a league comparison. Answer it with `find_plays` across teams if he gives the trait. It is not a report.
