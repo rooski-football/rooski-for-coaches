@@ -1,5 +1,9 @@
 # What's new
 
+## 0.6.7 — December 2026
+- Plain numbers in your scouting reports: every rate reads like "58% (156 of 269 snaps)", and a zero is "0" or "none".
+- After you set up your Rooski Drive, Rooski AI shows you what you can do next: "Start my day" for your brief and your list, "Start my Reset", career help, or scouting. Or just tell it what you're working on.
+
 ## 0.6.6 — November 2026
 - Back to Rooski's default: if you've changed a file Rooski made (or your profile) and want the Rooski way back, say "reset my practice plan to Rooski's default" or "what did I change from Rooski's version?". Rooski AI tells you what you changed, saves your version first as "(my version)", then puts Rooski's back. Nothing of yours is deleted.
 

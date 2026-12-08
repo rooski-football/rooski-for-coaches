@@ -22,7 +22,7 @@ One ability with three report types. The server computes every number; this skil
 | A self-scout of his own offense or defense | `rooski_run` kind `self_scout` | `self-scout.md` |
 | One question: how often, how many, by down, personnel, formation, coverage | `find_plays` with `group_by` | `tendency-study.md` |
 | Player grades | `get_player_grades` (a live pull, never part of a report) | — |
-| "What will they call on 3rd and 4?" | `find_plays` for the tendency with n, plus a plain line that no single call is certain | `tendency-study.md` |
+| "What will they call on 3rd and 4?" | `find_plays` for the tendency with its count, plus a plain line that no single call is certain | `tendency-study.md` |
 | "Teams whose defense looks like this opponent" | `find_plays` (a league comparison is not a report kind) | `tendency-study.md` |
 | One play drawn | `get_play_diagram` with a play id the report or `find_plays` returned | — |
 
@@ -53,7 +53,7 @@ Once a report kind is clear, open its reference file. Open `output-formats.md` b
 ## House rules (every report, every answer)
 
 1. **Every number comes from a tool, as printed.** Never re-total a table. Never add rows together. Never compute 100 minus the run rate. If the tool did not print a number, it does not go in the answer.
-2. **Every rate carries its n**, as printed: `58% (156/269)`.
+2. **Every rate carries its count, in plain words:** "58% (156 of 269 snaps)". The report prints it as `58% (156/269)`; always say it with "of" and what was counted (snaps, plays, runs, throws, games). Never write "n", "N" or "n=" to the coach, and never show a zero as a letter or a blank: write "0" or "none".
    - `LOW` means 5–9 snaps: a film lead, not a tendency.
    - A dash means fewer than 5 snaps: give the count, never a rate.
    - A tier word (HIGH / MED / LOW) goes beside any rate you lead with.
@@ -66,6 +66,6 @@ Once a report kind is clear, open its reference file. Open `output-formats.md` b
 9. **Each film is its own.** The games table shows each game on its own line. A lean that lives in one game is said as one game. When the coordinator or the quarterback changed, split the span with `games` or `seasons`. Never blend across that change.
 10. **No grades in a report.** Grades are a live pull, and only when he asks (`get_player_grades`).
 11. **Call it play-by-play data.** The Source line the tool prints is the only statement of where the data comes from; never add one of your own.
-12. **Report the threat, never the fit.** Write "Counter is their most explosive run", with its rate and n. Never write how to defend it, or how they should play it. The call is the coach's.
+12. **Report the threat, never the fit.** Write "Counter is their most explosive run", with its rate and count. Never write how to defend it, or how they should play it. The call is the coach's.
 13. **A finding must change a call.** A finding that lists three plays and predicts nothing, or tells a coordinator what he already knows, is cut. A weak finding stays in as "a lead to check on film", with its count.
 14. **Check before saying "not in the data."** First look at what the report and `find_plays` can say. When the store really can't answer something (receiver splits, RB depth, what they did after a big play), say so once, plainly, and give what it can answer.
