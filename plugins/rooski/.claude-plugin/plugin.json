@@ -8,6 +8,11 @@
     "url": "https://rooski.com"
   },
   "homepage": "https://rooski.com",
+  "repository": "https://github.com/rooski-football/rooski-for-coaches",
+  "documentationUrl": "https://rooski.com/start",
+  "supportUrl": "mailto:support@rooski.com",
+  "privacyPolicyUrl": "https://rooski.com/privacy",
+  "termsOfServiceUrl": "https://rooski.com/terms",
   "keywords": [
     "football",
     "coaching",
