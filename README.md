@@ -26,7 +26,7 @@ Coaches use Rooski for football work about their players: rosters, depth charts,
 
 ## What you publish
 
-Resumes, portfolios, letters and plans Rooski AI builds with you carry one small "Built with Rooski" line in the footer of the last page (and of a web portfolio), and no other Rooski name, logo or link. You can delete it.
+Resumes, portfolios, letters and plans Rooski AI builds with you carry one small "Built with Rooski" line in the footer of the last page, and no other Rooski name, logo or link. Your own files are yours to edit, so you can delete it from them; on a web portfolio Rooski hosts for you, the line stays.
 
 ## What's new
 
