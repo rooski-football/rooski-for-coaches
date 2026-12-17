@@ -20,6 +20,14 @@ Then just ask: "scout Kansas's offense", "self-scout our 3rd downs", "how often 
 /plugin install rooski@rooski
 ```
 
+## Player information
+
+Coaches use Rooski for football work about their players: rosters, depth charts, football grades, film notes. When a school or program uses Rooski, Rooski acts for the school as a school official under FERPA and uses player information only for that coaching work. Rooski never sells player information, uses it for ads, builds player profiles beyond coaching, or uses it to train AI models. Players don't log in; Rooski is for adult coaches. A coach or school can ask support@rooski.com to delete any player's information. Details: [rooski.com/privacy](https://rooski.com/privacy).
+
+## What you publish
+
+Resumes, portfolios, letters and plans Rooski AI builds with you carry one small "Built with Rooski" line in the footer of the last page (and of a web portfolio), and no other Rooski name, logo or link. You can delete it.
+
 ## What's new
 
 See [CHANGELOG.md](CHANGELOG.md).
