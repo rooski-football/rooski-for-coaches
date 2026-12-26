@@ -1,5 +1,8 @@
 # What's new
 
+## 0.6.8 — December 2026
+- Rooski is in Claude's connector directory. New coaches connect it there: https://claude.ai/directory/connectors/rooski. If Rooski is already connected, you don't need to do anything.
+
 ## 0.6.7 — December 2026
 - Plain numbers in your scouting reports: every rate reads like "58% (156 of 269 snaps)", and a zero is "0" or "none".
 - After you set up your Rooski Drive, Rooski AI shows you what you can do next: "Start my day" for your brief and your list, "Start my Reset", career help, or scouting. Or just tell it what you're working on.

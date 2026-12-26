@@ -9,9 +9,9 @@ One ability with three report types. The server computes every number; this skil
 
 ## The tools
 
-- **They come from the Rooski connector** (MCP server `rooski-ask-the-data`): `rooski_run`, `find_plays`, `get_play_diagram`, `get_player_grades`.
-- **Match a tool by its name, not its prefix.** The coach named the connector when he added it (for example "Hornets Data"), so the name in front of the tool differs by program.
-- **No Rooski tools in the list:** say once that the Rooski connector isn't connected, and that he adds it under Customize > Connectors. Never answer from general football as if it were his data.
+- **They come from the Rooski connector** (listed in Claude's connector directory): `rooski_run`, `find_plays`, `get_play_diagram`, `get_player_grades`.
+- **Match a tool by its name, not its prefix.** The name in front of the tool can differ by program.
+- **No Rooski tools in the list:** say once that the Rooski connector isn't connected, and that he turns it back on under Customize > Connectors, or connects it from Claude's connector directory if he never has: https://claude.ai/directory/connectors/rooski. Never answer from general football as if it were his data.
 - **`rooski_run` missing but `find_plays` there:** not every seat serves the full report. Build the answer from `find_plays` the way `tendency-study.md` lays out, and say the full report isn't on his seat.
 
 ## Pick the tool from the ask
