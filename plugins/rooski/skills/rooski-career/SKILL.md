@@ -17,12 +17,12 @@ His own job search: his resume, his portfolio, going after a job, and getting re
 1. **In every career chat, open the start first:** `rooski_get` with `{ kind: "starter", id: "career" }`. Follow what it returns, as written. Do this even when he starts in the middle ("mock interview me").
 2. **Open the step he picks:** `rooski_get` with `{ kind: "starter", id: "career-1" }` for his resume, `"career-2"` his portfolio, `"career-3"` help with a job, `"career-4"` interview prep. The start says which is which. Don't open the ones he hasn't picked.
 3. **Open a master when the step says to,** before you write that file: `rooski_get` with `{ kind: "starter", id: "coaching-resume" }`, and the same way `"coaching-portfolio"`, `"job-log"`, `"coaching-network"` or `"coaching-beliefs"`.
-4. **Match a tool by its name, not its prefix.** The coach named the Rooski connector when he added it, so the prefix differs by program.
+4. **Match a tool by its name, not its prefix.** The name in front of the tool can differ by program.
 5. **His Drive connector** (Google Drive) finds, reads and saves his files; **his Google Sheets and Google Docs connectors** (he connects them too) edit inside them on his go, as the steps say.
 
 ## When the steps aren't there
 
-- **No Rooski tools in his list:** say once, plainly, that the Rooski connector isn't connected, so you can't open Rooski's career steps, and that he adds it under Customize > Connectors.
+- **No Rooski tools in his list:** say once, plainly, that the Rooski connector isn't connected, so you can't open Rooski's career steps, and that he turns it back on under Customize > Connectors, or connects it from Claude's connector directory if he never has: https://claude.ai/directory/connectors/rooski.
 - **`rooski_get` has no `starter` kind, or the `career` id isn't found:** say once, plainly, that Rooski's career steps aren't on his Rooski yet.
 - **A step or a master doesn't come back:** say once that that part isn't on his Rooski yet. Don't write the file that step or master is for as Rooski's, and never fill it in from memory; work only from what did come back.
 - **Then:** he can still get plain help with what he asked. Never present it as Rooski's resume, portfolio or steps, and never write Rooski's steps or masters from memory.

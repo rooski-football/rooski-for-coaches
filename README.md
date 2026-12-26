@@ -2,7 +2,7 @@
 
 Rooski's plugin for football coaches. It teaches your AI four things: how to build scouting reports, self-scouts and tendency studies from your program's play-by-play data; how to set up and keep your **Rooski Drive**, your football folders in Google Drive; how to run the **Rooski Reset** with you, from Rooski's Reset steps; and how to help with your own **job search** (your resume, portfolio, job openings and interview prep), from Rooski's career steps.
 
-The plugin holds instructions only. Your data and every number come from the **Rooski connector**, which you add from Claude's connector directory at https://claude.ai/directory/connectors/rooski and sign in with the email you bought Rooski with. If Rooski already set up a connection for your program, keep using that one. Without the connector, the plugin has nothing to read.
+The plugin holds instructions only. Your data and every number come from the **Rooski connector**. Add it from Claude's connector directory at https://claude.ai/directory/connectors/rooski, then sign in with the email you bought Rooski with. If Rooski already set up a connection for your program, keep using that one. Without the connector, the plugin has nothing to read.
 
 ## Install in Claude (web or desktop app)
 
